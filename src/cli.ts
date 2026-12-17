@@ -48,7 +48,8 @@ EXAMPLES:
   # Run with environment variable
   TELEGRAM_BOT_API_TOKEN=your_token_here npx telegram-bot-mcp-server
 
-  # Run with token in .env file
+  # Run with an exported environment variable
+  export TELEGRAM_BOT_API_TOKEN=your_token_here
   npx telegram-bot-mcp-server
 
 MCP CLIENT CONFIGURATION:
