@@ -23,10 +23,10 @@
   resolved "https://registry.yarnpkg.com/@telegraf/types/-/types-7.1.0.tgz#d8bd9b2f5070b4de46971416e890338cd89fc23d"
   integrity sha512-kGevOIbpMcIlCDeorKGpwZmdH7kHbqlk/Yj6dEpJMKEQw5lk0KVQY0OLXaCswy8GqlIVLd5625OB+rAntP9xVw==
 
-"@types/node@^22.20.6":
-  version "22.20.6"
-  resolved "https://registry.yarnpkg.com/@types/node/-/node-22.20.6.tgz#9fcc4ce808b308bda410ae741bb7ff99b76f5477"
-  integrity sha512-vDsVXyIC4vhuGfe+eMMqJ5VP2BMqeWcbvMIoHIeE0nbY6qyrJSnxBpw2zIL7/tv55/Zf7lzKbdlq+lq+wt5N5w==
+"@types/node@^22.20.8":
+  version "22.20.8"
+  resolved "https://registry.yarnpkg.com/@types/node/-/node-22.20.8.tgz#8a267fcb53ca2c4777903d6db182da57184f5de2"
+  integrity sha512-HIbu2jGjtyPQptTmB/D/rtGXwdz5ZRxQ9AkMJCT/t7jNNg/+91X+pOBGV9/PC1Qt78QXrnptUfkssoDQyWgsAA==
   dependencies:
     undici-types "~6.21.0"
 
