@@ -121,10 +121,6 @@ Or add it to your MCP client configuration:
 const server = new McpServer({
   name: "telegram_bot",
   version: packageInfo.version,
-  capabilities: {
-    resources: {},
-    tools: {},
-  },
 });
 
 const bot = new Telegraf(TELEGRAM_BOT_API_TOKEN);
