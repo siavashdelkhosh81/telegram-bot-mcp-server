@@ -5,9 +5,6 @@ import { TelegramCommandSchema } from "./types";
 import {
   sendLongMessage,
   sendPhotoWithLongCaption,
-  createTelegramError,
-  formatErrorForMCP,
-  logError,
   handleToolError
 } from "./utils";
 
@@ -31,17 +28,7 @@ export function registerAllTools(server: McpServer, bot: Telegraf) {
           ],
         };
       } catch (error) {
-        const telegramError = createTelegramError(error, 'Testing bot authentication');
-        logError(telegramError, 'get-me');
-
-        return {
-          content: [
-            {
-              type: "text",
-              text: formatErrorForMCP(telegramError),
-            },
-          ],
-        };
+        return handleToolError(error, 'get-me', 'Testing bot authentication');
       }
     }
   );
@@ -70,17 +57,7 @@ export function registerAllTools(server: McpServer, bot: Telegraf) {
           ],
         };
       } catch (error) {
-        const telegramError = createTelegramError(error, `Sending message to chat ${chatId}`);
-        logError(telegramError, 'send-message');
-
-        return {
-          content: [
-            {
-              type: "text",
-              text: formatErrorForMCP(telegramError),
-            },
-          ],
-        };
+        return handleToolError(error, 'send-message', `Sending message to chat ${chatId}`);
       }
     }
   );
@@ -117,17 +94,7 @@ export function registerAllTools(server: McpServer, bot: Telegraf) {
           ],
         };
       } catch (error) {
-        const telegramError = createTelegramError(error, `Sending photo to chat ${chatId}`);
-        logError(telegramError, 'send-photo');
-
-        return {
-          content: [
-            {
-              type: "text",
-              text: formatErrorForMCP(telegramError),
-            },
-          ],
-        };
+        return handleToolError(error, 'send-photo', `Sending photo to chat ${chatId}`);
       }
     }
   );
@@ -156,17 +123,7 @@ export function registerAllTools(server: McpServer, bot: Telegraf) {
           ],
         };
       } catch (error) {
-        const telegramError = createTelegramError(error, `Banning user ${userId} from chat ${chatId}`);
-        logError(telegramError, 'kick-chat-member');
-
-        return {
-          content: [
-            {
-              type: "text",
-              text: formatErrorForMCP(telegramError),
-            },
-          ],
-        };
+        return handleToolError(error, 'kick-chat-member', `Banning user ${userId} from chat ${chatId}`);
       }
     }
   );
@@ -197,17 +154,7 @@ export function registerAllTools(server: McpServer, bot: Telegraf) {
           ],
         };
       } catch (error) {
-        const telegramError = createTelegramError(error, `Unbanning user ${userId} from chat ${chatId}`);
-        logError(telegramError, 'un-ban-chat-member');
-
-        return {
-          content: [
-            {
-              type: "text",
-              text: formatErrorForMCP(telegramError),
-            },
-          ],
-        };
+        return handleToolError(error, 'un-ban-chat-member', `Unbanning user ${userId} from chat ${chatId}`);
       }
     }
   );
@@ -235,17 +182,7 @@ export function registerAllTools(server: McpServer, bot: Telegraf) {
           ],
         };
       } catch (error) {
-        const telegramError = createTelegramError(error, `Getting chat information for ${chatId}`);
-        logError(telegramError, 'get-chat');
-
-        return {
-          content: [
-            {
-              type: "text",
-              text: formatErrorForMCP(telegramError),
-            },
-          ],
-        };
+        return handleToolError(error, 'get-chat', `Getting chat information for ${chatId}`);
       }
     }
   );
