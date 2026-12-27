@@ -8,7 +8,7 @@ A powerful **Model Context Protocol (MCP) server** for seamless Telegram Bot API
 
 ## ✨ Key Features
 
-- **📝 44 Tools, Rich API Coverage**: Messaging, media, polls, chat administration, invite links, and bot configuration
+- **📝 45 Tools, Rich API Coverage**: Messaging, media, polls, chat administration, invite links, and bot configuration
 - **🔄 Intelligent Message Splitting**: Automatically handles Telegram's 4096 character limit while preserving word boundaries and formatting
 - **🖼️ Full Media Support**: Photos, documents, videos, audio, voice messages, animations, and stickers by file_id or URL
 - **🎲 Interactive Content**: Polls, quizzes, dice, locations, contacts, and chat actions (typing indicators)
@@ -96,7 +96,7 @@ Add this configuration to your MCP client (Claude Desktop, etc.):
 }
 ```
 
-## 🛠️ Available Tools (44)
+## 🛠️ Available Tools (45)
 
 ### 📨 Messaging
 
@@ -219,7 +219,7 @@ For all media tools, `media` accepts a Telegram `file_id` (recommended) or an HT
 
 ### Common Issues
 
-#### "No bot token" Error
+#### "Missing Telegram Bot Token" Error
 ```bash
 ❌ Error: Missing Telegram Bot Token
 ```
